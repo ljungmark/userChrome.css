@@ -1,0 +1,12 @@
+/* Remove Back- and Foward buttons. I use mouse keys or touch swipes for navigating back and forth. */
+toolbarbutton#back-button,
+toolbarbutton#forward-button {
+	display: none;
+	visibility: hidden;
+}
+
+:root {
+	/* Decrease the border around the main window.
+	   It's just more aesthetically pleasing, but it also removes the odd white artifact around the edges. */
+	--zen-element-separation: 4px!important;
+}
